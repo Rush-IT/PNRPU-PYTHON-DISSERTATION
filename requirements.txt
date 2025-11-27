@@ -1,0 +1,6 @@
+fastapi[all]
+requests
+uvicorn[standard]
+mysql-connector-python
+requests
+pytest
