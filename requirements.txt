@@ -4,3 +4,6 @@ uvicorn[standard]
 mysql-connector-python
 requests
 pytest
+pillow
+numpy
+functools

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Система распознавания дефектов</title>
+	<link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+	<div class="container">
+		<h1>Распознавание дефектов на изображении</h1>
+
+		<form id="upload-form">
+			<label for="file-input">Выберите изображение (JPEG/PNG):</label>
+			<input type="file" id="file-input" name="file" accept="image/jpeg,image/png" required>
+			<button type="submit">Отправить</button>
+		</form>
+
+		<div id="preview">
+			<h2>Предпросмотр</h2>
+			<img id="preview-img" alt="Предпросмотр" style="display:none; max-width: 400px;">
+		</div>
+
+		<div id="result" class="hidden">
+			<h2>Результат анализа</h2>
+			<p><strong>Статус:</strong> <span id="result-label"></span></p>
+			<p><strong>Уверенность:</strong> <span id="result-confidence"></span></p>
+			<p><strong>Время обработки:</strong> <span id="result-time"></span> мс</p>
+			<pre id="result-extra"></pre>
+		</div>
+
+		<div id="error" class="hidden"></div>
+	</div>
+
+	<script src="/static/js/app.js"></script>
+</body>
+
+</html>
